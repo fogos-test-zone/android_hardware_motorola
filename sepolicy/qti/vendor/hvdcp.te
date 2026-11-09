@@ -1,1 +1,2 @@
 r_dir_file(vendor_hvdcp, vendor_sysfs_sensors)
+allow vendor_hvdcp sysfs:file r_file_perms;
